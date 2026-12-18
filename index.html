@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8dce9">
+    <title>Our Little Love Story ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+    <div class="stars"></div>
+    <div id="particles"></div>
+
+    <!-- SCREEN 1: OPENING -->
+    <section id="opening" class="screen active">
+        <div class="scene">
+            <div class="moon">☾</div>
+            <div class="sparkle sparkle-one">✦</div>
+            <div class="sparkle sparkle-two">✧</div>
+
+            <div class="anime-girl" aria-hidden="true">
+                <div class="girl-hair"></div>
+                <div class="girl-face">
+                    <span class="eye left-eye">●</span>
+                    <span class="eye right-eye">●</span>
+                    <span class="blush left-blush"></span>
+                    <span class="blush right-blush"></span>
+                    <span class="mouth">ᴗ</span>
+                </div>
+                <div class="girl-body"></div>
+                <div class="girl-bow">🎀</div>
+            </div>
+
+            <div class="scene-content">
+                <span class="eyebrow">✧ A LITTLE SURPRISE FOR YOU ✧</span>
+                <h1>A Special Letter<br>For You <span>♡</span></h1>
+                <p>I have something special to show you...</p>
+
+                <div class="envelope-area">
+                    <div class="envelope" id="envelope">
+                        <div class="envelope-back"></div>
+                        <div class="envelope-letter">For You ♡</div>
+                        <div class="envelope-front"></div>
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-heart">♥</div>
+                    </div>
+                </div>
+
+                <button id="openBtn" class="glow-button">
+                    Open My Letter ♡
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 2: VALENTINE QUESTION -->
+    <section id="question" class="screen">
+        <div class="scene question-scene">
+            <div class="moon">☾</div>
+            <div class="sparkle sparkle-one">✦</div>
+            <div class="sparkle sparkle-two">✧</div>
+
+            <div class="anime-boy" aria-hidden="true">
+                <div class="boy-hair"></div>
+                <div class="boy-face">
+                    <span class="eye">●</span>
+                    <span class="eye">●</span>
+                    <span class="boy-blush"></span>
+                    <span class="boy-mouth">ᴗ</span>
+                </div>
+                <div class="boy-body"></div>
+            </div>
+
+            <div class="scene-content">
+                <span class="eyebrow">✧ ONE LITTLE QUESTION ✧</span>
+                <h1>Will You Be<br>Mine? <span>♡</span></h1>
+                <p>I have one important question for you...</p>
+
+                <div class="button-group">
+                    <button id="yesBtn" class="glow-button">YES! ♡</button>
+                    <button id="noBtn" class="no-button">NO 😢</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 3: CELEBRATION -->
+    <section id="celebration" class="screen">
+        <div class="scene celebration-scene">
+            <div class="celebration-art">🌸</div>
+            <div class="celebration-heart">💗</div>
+            <div class="celebration-sparkle">✧ ✦ ✧</div>
+
+            <div class="scene-content">
+                <span class="eyebrow">✧ MY HEART IS SO HAPPY ✧</span>
+                <h1>I Love You, Babe! ♡</h1>
+                <p>You make me feel so loved. Thank you!</p>
+                <p>I have something else for you...</p>
+
+                <button id="letterBtn" class="glow-button">
+                    Continue ♡
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 4: QUESTIONNAIRE -->
+    <section id="questionnaire" class="screen">
+        <div class="form-scene">
+            <div class="form-character">🌸</div>
+
+            <div class="form-card">
+                <span class="eyebrow">✧ JUST BETWEEN US ✧</span>
+                <h1>A Few Questions<br>For You ♡</h1>
+
+                <p class="form-intro">
+                    Please answer these questions honestly.
+                </p>
+
+                <form id="promiseForm">
+                    <div class="question-item">
+                        <label for="answer1">
+                            <span>01</span>
+                            What was the first thing you liked about me?
+                        </label>
+                        <textarea id="answer1" name="answer1"
+                            placeholder="Your answer..." required></textarea>
+                    </div>
+
+                    <div class="question-item">
+                        <label for="answer2">
+                            <span>02</span>
+                            Do you think you can handle me, even on my difficult days? Why?
+                        </label>
+                        <textarea id="answer2" name="answer2"
+                            placeholder="Your answer..." required></textarea>
+                    </div>
+
+                    <div class="question-item">
+                        <label for="answer3">
+                            <span>03</span>
+                            How will you show me that you're serious about us?
+                        </label>
+                        <textarea id="answer3" name="answer3"
+                            placeholder="Your answer..." required></textarea>
+                    </div>
+
+                    <div class="question-item">
+                        <label for="answer4">
+                            <span>04</span>
+                            What does staying by my side mean to you?
+                        </label>
+                        <textarea id="answer4" name="answer4"
+                            placeholder="Your answer..." required></textarea>
+                    </div>
+
+                    <div class="question-item">
+                        <label for="answer5">
+                            <span>05</span>
+                            What can you promise me as my partner?
+                        </label>
+                        <textarea id="answer5" name="answer5"
+                            placeholder="Your answer..." required></textarea>
+                    </div>
+
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+
+                    <button id="submitBtn" type="submit" class="glow-button">
+                        Send My Answers ♡
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 5: VINTAGE LOVE LETTER -->
+    <section id="loveLetter" class="screen">
+        <div class="vintage-scene">
+
+            <div class="letter-decoration flower flower-one">🌸</div>
+            <div class="letter-decoration flower flower-two">🌷</div>
+            <div class="letter-decoration floating-heart">♡</div>
+
+            <div class="vintage-card">
+                <div class="card-top">
+                    <span>✧ A LITTLE LOVE NOTE ✧</span>
+                    <div class="tiny-hearts">♡ ♡ ♡</div>
+                </div>
+
+                <div class="postmark">
+                    <span>WITH LOVE</span>
+                    <strong>♡</strong>
+                    <small>FOREVER & ALWAYS</small>
+                </div>
+
+                <h1>For you my handsome partner ♡</h1>
+
+                <p class="letter-subtitle">
+                    A little piece of my heart, written just for you.
+                </p>
+
+                <div class="vintage-divider">
+                    <span>❀</span>
+                    <span>♡</span>
+                    <span>❀</span>
+                </div>
+
+                <div class="vintage-paper">
+                    <div class="paper-tape"></div>
+
+                    <div class="paper-content">
+                        <p class="dear-text">Hello Babe!,</p>
+                        <p id="typedMessage"></p>
+
+                        <div class="letter-signature">
+                            With all my love,
+                            <span>♡</span>
+                        </div>
+                    </div>
+
+                    <div class="wax-seal">♥</div>
+                </div>
+
+                <div class="card-bottom">
+                    <span>MADE WITH LOVE</span>
+                    <span>♡ 2026 ♡</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
